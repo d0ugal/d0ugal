@@ -1,1 +1,1 @@
-# Good afternoon, happy Thursday! ☃️
+# Good morning, happy Friday! 🎅
